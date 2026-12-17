@@ -858,6 +858,24 @@ select option{
 
 <script>
 const LOGO_B64 = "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";
+// ---- QC fix helpers ----
+// C6: escape user text before inserting into the email HTML
+function esc(v) {
+  return String(v == null ? '' : v)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+// C6: only allow http(s) links; add https:// to bare www. links
+function safeUrl(v) {
+  const u = String(v || '').trim();
+  if (/^https?:\/\//i.test(u)) return u;
+  if (/^www\./i.test(u)) return 'https://' + u;
+  return '';
+}
+// C5: remove internal marker symbols (' and ^) from scheme/product names
+function cleanName(v) {
+  return String(v || '').replace(/[\^']/g, '').replace(/\s{2,}/g, ' ').replace(/\s+-\s*$/, '').trim();
+}
 // Product data per scheme
 const SCHEME_PRODUCTS = {
   'ATMANIRBHAR LITS - 2022\'': [
@@ -1139,6 +1157,8 @@ function loadProducts(s) {
   const scheme = document.getElementById(s+'-name-sel').value;
   const container = document.getElementById(s+'-products');
   const products = SCHEME_PRODUCTS[scheme];
+  // C3: remove benefit rows that came from the previously selected scheme
+  document.querySelectorAll('#'+s+'-benefits .benefit-row[data-synced]').forEach(r => r.remove());
   if (!products || products.length === 0) { container.style.display='none'; container.innerHTML=''; return; }
   container.style.display = 'block';
   container.innerHTML = '<div style="font-size:9px;color:#2A2A2A;margin-bottom:6px;text-transform:uppercase;letter-spacing:0.8px;font-weight:700;">Select Products</div>' +
@@ -1147,11 +1167,40 @@ function loadProducts(s) {
       <span>${p}</span></label>`).join('');
 }
 
+// C4: details such as years / EFCI cap / amount cap kept in the value
+function productExtras(s) {
+  const out = [];
+  const yrs = s.match(/(\d+)\s*Yrs?\b/i);
+  if (yrs) out.push(`${yrs[1]} ${yrs[1] === '1' ? 'Year' : 'Years'}`);
+  const efci = s.match(/(?:up\s*to\s*)?(\d+(?:\.\d+)?)\s*%\s*(?:of\s*)?EFCI/i);
+  if (efci) out.push(`up to ${efci[1]}% of EFCI`);
+  const amt = s.match(/up\s*to\s*(\d+(?:\.\d+)?)\s*(Lac|Lakh|Cr)\b/i);
+  if (amt) out.push(`up to ${amt[1]} ${/cr/i.test(amt[2]) ? 'Cr' : 'Lac'}`);
+  if (/CAP\s*GOODS/i.test(s)) out.push('Capital Goods');
+  if (/above\s*100\s*Cr/i.test(s)) { const m = s.match(/\/\s*(\d+(?:\.\d+)?%)\s*above\s*100\s*Cr/i); if (m) out.push(`${m[1]} above 100 Cr`); }
+  return out;
+}
+function withExtras(val, s, skipEfci) {
+  let ex = productExtras(s);
+  if (skipEfci) ex = ex.filter(e => !/EFCI/.test(e));
+  return ex.length ? `${val} (${ex.join(', ')})` : val;
+}
+// percentage written right before or right after a keyword, e.g. "55% - Capital" / "Capital Subsidy – 25%"
+function pctNear(s, kw) {
+  const before = s.match(new RegExp('(\\d+(?:\\.\\d+)?)\\s*%\\s*[-–]?\\s*' + kw, 'i'));
+  if (before) return before[1] + '%';
+  const after = s.match(new RegExp(kw + '[^%\\d]{0,25}?(\\d+(?:\\.\\d+)?)\\s*%', 'i'));
+  if (after) return after[1] + '%';
+  return '';
+}
+
 function parseProduct(p) {
   // Returns {name, val} from product string
   // Viksit Gujarat Industrial Policy 2026 products (prefix "VG-")
   if (/^VG-/i.test(p)) {
     const tag  = (p.match(/\[([^\]]+)\]/) || [])[1];
+    // category code between "VG-" and the first % / RS. segment, e.g. MSME, MSME-STS, ULTRA MEGA-TS
+    const cat  = (p.match(/^VG-(.+?)-(?=\d|RS\.)/i) || [])[1] || '';
     const yrsM = p.match(/(\d+)\s*Yr/i);
     const capM = p.match(/up to\s*(\d+(?:\.\d+)?%)\s*of\s*EFCI/i);
     const pctM = p.match(/(\d+(?:\.\d+)?%)/);
@@ -1159,152 +1208,97 @@ function parseProduct(p) {
     const yrs  = yrsM ? `${yrsM[1]} ${yrsM[1] === '1' ? 'Year' : 'Years'}` : '';
     const extra = [yrs, capM ? `up to ${capM[1]} of EFCI` : ''].filter(Boolean).join(', ');
     const withExtra = v => extra ? `${v} (${extra})` : v;
-    if (/Capital/i.test(p))       return { name: tag ? `Capital Subsidy (${tag})` : 'Capital Subsidy', val: withExtra(pct) };
-    if (/Interest/i.test(p))      return { name: 'Interest Subsidy', val: withExtra(pct) };
-    if (/Power Tariff/i.test(p)) { const rs = (p.match(/RS\.?\s*(\d+)/i) || [])[1]; return { name: 'Power Tariff', val: withExtra(rs ? `Rs. ${rs}` : '—') }; }
-    if (/CGTMSE/i.test(p))        return { name: 'CGTMSE Fees Reimbursement', val: pct };
-    if (/EPF/i.test(p))           return { name: 'EPF Reimbursement', val: pct };
-    if (/Rent/i.test(p))          return { name: tag ? `Rent Assistance (${tag})` : 'Rent Assistance', val: pct };
-    if (/Power Conn/i.test(p))    return { name: 'Power Connection Charges', val: pct };
-    if (/Stamp Duty/i.test(p))    return { name: 'Stamp Duty Reimbursement', val: pct };
+    const label = (base) => { const bits = [cat, tag].filter(Boolean).join(', '); return bits ? `${base} (${bits})` : base; };
+    if (/Capital/i.test(p))       return { name: label('Capital Subsidy'), val: withExtra(pct) };
+    if (/Interest/i.test(p))      return { name: label('Interest Subsidy'), val: withExtra(pct) };
+    if (/Power Tariff/i.test(p)) { const rs = (p.match(/RS\.?\s*(\d+)/i) || [])[1]; return { name: label('Power Tariff'), val: withExtra(rs ? `Rs. ${rs}` : '—') }; }
+    if (/CGTMSE/i.test(p))        return { name: label('CGTMSE Fees Reimbursement'), val: pct };
+    if (/EPF/i.test(p))           return { name: label('EPF Reimbursement'), val: pct };
+    if (/Rent/i.test(p))          return { name: label('Rent Assistance'), val: pct };
+    if (/Power Conn/i.test(p))    return { name: label('Power Connection Charges'), val: pct };
+    if (/Stamp Duty/i.test(p))    return { name: label('Stamp Duty Reimbursement'), val: pct };
   }
 
   const s = p;
+  const sub = /Rooftop Solar/i.test(s) ? ' (Rooftop Solar)' : /Ground Mounted Solar/i.test(s) ? ' (Ground Mounted Solar)' : /Wind Mill/i.test(s) ? ' (Wind Mill)' : '';
 
-  // Interest patterns
-  const intMatch = s.match(/(\d+(?:\.\d+)?%)\s*Interest(?:.*?(\d+)\s*Yrs?)?/i);
-  if (intMatch) {
-    const pct = intMatch[1];
-    const yrs = intMatch[2];
-    // Sub-type
-    if (/Rooftop Solar/i.test(s)) return { name: 'Interest Subsidy (Rooftop Solar)', val: yrs ? `${pct} (${yrs} Years)` : pct };
-    if (/Ground Mounted Solar/i.test(s)) return { name: 'Interest Subsidy (Ground Mounted Solar)', val: yrs ? `${pct} (${yrs} Years)` : pct };
-    if (/Wind Mill/i.test(s)) return { name: 'Interest Subsidy (Wind Mill)', val: yrs ? `${pct} (${yrs} Years)` : pct };
-    return { name: 'Interest Subsidy', val: yrs ? `${pct} (${yrs} Years)` : pct };
+  // SGST Reimbursement (checked before Interest/VAT so the % is kept)
+  if (/SGST\s*Reimbursement/i.test(s)) {
+    const pct = pctNear(s, 'SGST') || pctNear(s, 'SGST\\s*Reimbursement');
+    return { name: 'SGST Reimbursement', val: withExtras(pct || '—', s) };
   }
 
-  // Capital patterns
-  const capMatch = s.match(/(\d+(?:\.\d+)?%)\s*Capital/i);
-  if (capMatch) {
-    const pct = capMatch[1];
-    if (/Rooftop Solar/i.test(s)) return { name: 'Capital Subsidy (Rooftop Solar)', val: pct };
-    if (/Ground Mounted Solar/i.test(s)) return { name: 'Capital Subsidy (Ground Mounted Solar)', val: pct };
-    if (/Wind Mill/i.test(s)) return { name: 'Capital Subsidy (Wind Mill)', val: pct };
-    if (/SC.ST/i.test(s)) return { name: 'Capital Subsidy (SC/ST)', val: pct };
-    if (/Infra/i.test(s)) return { name: 'Capital Subsidy (Infrastructure)', val: pct };
-    return { name: 'Capital Subsidy', val: pct };
+  // Interest
+  if (/Interest/i.test(s)) {
+    const pct = pctNear(s, 'Interest');
+    if (pct) return { name: 'Interest Subsidy' + sub, val: withExtras(pct, s) };
   }
 
-  // SGST Reimbursement
-  const sgstMatch = s.match(/(\d+(?:\.\d+)?%)\s*SGST\s*Reimbursement/i);
-  if (sgstMatch) return { name: 'SGST Reimbursement', val: sgstMatch[1] };
+  // Capital
+  if (/Capital/i.test(s)) {
+    const pct = pctNear(s, 'Capital(?:\\s*Subsidy)?');
+    if (pct) {
+      let name = 'Capital Subsidy' + sub;
+      if (/SC.ST/i.test(s)) name = 'Capital Subsidy (SC/ST)';
+      else if (/Infra/i.test(s)) name = 'Capital Subsidy (Infrastructure)';
+      return { name, val: withExtras(pct, s, /Capital of eFCI/i.test(s) ? false : false) };
+    }
+  }
 
-  // Power Tariff
-  if (/Power Tariff/i.test(s)) return { name: 'Power Tariff', val: 'Rs. 1' };
+  // Power Tariff — only show Rs. value when the product states it
+  if (/Power Tariff/i.test(s)) { const rs = (s.match(/Rs\.?\s*(\d+)/i) || [])[1]; return { name: 'Power Tariff', val: rs ? `Rs. ${rs}` : '—' }; }
 
   // Electric
   if (/ELECTRIC\s*-\s*LT/i.test(s)) return { name: 'ELECTRIC - LT', val: 'One Time' };
   if (/ELECTRIC\s*-\s*HT/i.test(s)) return { name: 'ELECTRIC - HT', val: 'One Time' };
   if (/DG\s*Set/i.test(s)) return { name: 'ELECTRIC - DG Set', val: 'One Time' };
 
-  // EPF Reimbursement
-  if (/EPF\s*Reimbursement/i.test(s)) return { name: 'EPF Reimbursement', val: '—' };
+  // EPF Reimbursement (keeps % if stated, e.g. "EPF reimbursement 75%")
+  if (/EPF\s*Reimbursement/i.test(s)) return { name: 'EPF Reimbursement', val: pctNear(s, 'EPF\\s*Reimbursement') || '—' };
 
   // Stamp Duty
   const stampMatch = s.match(/(\d+(?:\.\d+)?%)\s*Stamp\s*Duty/i);
   if (stampMatch) return { name: 'Stamp Duty Reimbursement', val: stampMatch[1] };
+  if (/Reg.*Stamp|Stamp.*Concession/i.test(s)) return { name: 'Registration / Stamp Duty Concession', val: '100%' };
   if (/Stamp\s*Duty/i.test(s)) return { name: 'Stamp Duty Reimbursement', val: '100%' };
 
-  // Payroll Assistance
   if (/Payroll/i.test(s)) return { name: 'Payroll Assistance', val: '—' };
-
-  // CGTMSE
   if (/CGTMSE/i.test(s)) return { name: 'CGTMSE Fees Reimbursement', val: '—' };
-
-  // Power Connection Charges
   if (/Power Conn/i.test(s)) return { name: 'Power Connection Charges', val: '—' };
-
-  // Electricity Duty
-  if (/Electric.*Duty|Electricity.*Duty/i.test(s)) return { name: 'Electricity Duty Exemption', val: '—' };
-
-  // Luxury Tax
+  if (/Electric.*Duty|Electricity.*Duty/i.test(s)) { const m = s.match(/(\d+(?:\.\d+)?)\s*%/); return { name: 'Electricity Duty Exemption', val: m ? m[1] + '%' : '—' }; }
   if (/Luxury Tax/i.test(s)) return { name: 'Luxury Tax Exemption', val: '—' };
-
-  // Entertainment Tax
   if (/Entertainment Tax/i.test(s)) return { name: 'Entertainment Tax Exemption', val: '—' };
-
-  // Registration / Stamp Duty Concession
-  if (/Reg.*Stamp|Stamp.*Concession/i.test(s)) return { name: 'Registration / Stamp Duty Concession', val: '100%' };
-
-  // VAT/GST
   if (/VAT|CST|GST/i.test(s)) return { name: 'VAT/CST/GST Reimbursement', val: '—' };
-
-  // Patent
-  if (/Patent/i.test(s)) return { name: 'Patent Assistance', val: '—' };
-
-  // Quality Certification
-  if (/Quality Cert/i.test(s)) return { name: 'Quality Certification', val: '—' };
-
-  // ZED Certification
+  if (/Patent/i.test(s)) return { name: 'Patent Assistance', val: (s.match(/(\d+(?:\.\d+)?)\s*%/) || [])[1] ? s.match(/(\d+(?:\.\d+)?)\s*%/)[1] + '%' : '—' };
+  if (/Quality Cert/i.test(s)) return { name: 'Quality Certification', val: (s.match(/(\d+(?:\.\d+)?)\s*%/) || [])[1] ? s.match(/(\d+(?:\.\d+)?)\s*%/)[1] + '%' : '—' };
   if (/ZED/i.test(s)) return { name: 'ZED Certification', val: '—' };
-
-  // ERP Assistance
   if (/ERP/i.test(s)) return { name: 'ERP Assistance', val: '—' };
-
-  // Technology Acquisition
   if (/Technology Acq/i.test(s)) return { name: 'Technology Acquisition', val: '—' };
-
-  // Rent Assistance
   if (/Rent/i.test(s)) return { name: 'Rent Assistance', val: '—' };
-
-  // Energy / Water Saving
   if (/Energy.*Water|Water.*Saving/i.test(s)) return { name: 'Energy & Water Saving', val: '—' };
-
-  // R&D
   if (/R\s*&\s*D/i.test(s)) return { name: 'R & D Assistance', val: '—' };
-
-  // MDA
   if (/MDA/i.test(s)) return { name: 'Market Development Assistance', val: '—' };
-
-  // Environment / ZLD
   if (/ZLD/i.test(s)) return { name: 'Environment (ZLD)', val: '—' };
   if (/Environment/i.test(s)) return { name: 'Environment Assistance', val: '—' };
-
-  // Operational Assistance
   if (/Operational/i.test(s)) return { name: 'Operational Assistance', val: '—' };
-
-  // Employment Generation
   if (/Employment|Emplyooement/i.test(s)) return { name: 'Employment Generation Incentive', val: '—' };
-
-  // Letter of Credit / Bank Guarantee
   if (/Letter of Credit/i.test(s)) return { name: 'Letter of Credit', val: '—' };
   if (/Bank Guarantee.*Electricity/i.test(s)) return { name: 'Bank Guarantee (Electricity)', val: '—' };
   if (/Bank Guarantee.*Working/i.test(s)) return { name: 'Bank Guarantee (Working Capital)', val: '—' };
   if (/Bank Guarantee/i.test(s)) return { name: 'Bank Guarantee', val: '—' };
-
-  // IEM Certificate
   if (/IEM/i.test(s)) return { name: 'IEM Certificate', val: '—' };
-
-  // Audit
   if (/Audit/i.test(s)) return { name: 'Audit Assistance', val: '—' };
-
-  // Dormitory
   if (/Dorm/i.test(s)) return { name: 'Dormitory', val: '—' };
-
-  // Production Linked Incentive
   if (/Production Linked/i.test(s)) return { name: 'Production Linked Incentive', val: '—' };
-
-  // Market Development
   if (/Market Dev/i.test(s)) return { name: 'Market Development', val: '—' };
-
-  // Research and Development (ESDM)
   if (/Research.*Development/i.test(s)) return { name: 'Research & Development', val: '—' };
-
-  // EPF Assistance
   if (/EPF.*Assist/i.test(s)) return { name: 'EPF Assistance', val: '—' };
+  if (/OPEX/i.test(s)) return { name: 'OPEX Assistance', val: pctNear(s, 'of\\s*eligible\\s*OPEX') || '—' };
+  if (/CAPEX/i.test(s)) return { name: 'CAPEX Assistance', val: pctNear(s, 'of\\s*eligible\\s*CAPEX') || '—' };
 
-  // Fallback: use product name as-is
-  return { name: p, val: '—' };
+  // Fallback: product name as-is (markers removed), keep any % stated
+  const anyPct = (s.match(/(\d+(?:\.\d+)?)\s*%/) || [])[1];
+  return { name: cleanName(p), val: anyPct ? anyPct + '%' : '—' };
 }
 
 function syncProducts(s) {
@@ -1332,7 +1326,7 @@ function getSchemeName(s) {
   const sel = document.getElementById(s+'-name-sel');
   if (!sel.value || sel.value === '') return '';
   if (sel.value === 'Other') return document.getElementById(s+'-name-other').value.trim();
-  return sel.value;
+  return cleanName(sel.value); // C5
 }
 
 function getBank() {
@@ -1466,24 +1460,38 @@ function generateEmail() {
   const addContact = document.getElementById('f-accountant').value;
   const notes      = getNotes();
   const prod       = getProductionInfo();
+  // C1: escalation contact
+  const escName  = document.getElementById('f-esc-name').value.trim();
+  const escMob   = document.getElementById('f-esc-mob').value.trim();
+  const escEmail = document.getElementById('f-esc-email').value.trim();
 
-  const schemeNames = [s1name, s2name, s3name].filter(Boolean);
+  const schemeNames = [s1name, s2name, s3name].filter(Boolean).map(esc); // C6
   const schemeList  = schemeNames.length > 1
     ? schemeNames.slice(0,-1).join(', ') + ' &amp; ' + schemeNames[schemeNames.length-1]
     : schemeNames[0] || '[Scheme Name]';
 
+  // C6: escaped copies of every user-entered value used in the HTML below
+  const E = {
+    firm: esc(firm), firmtype: esc(firmtype), projtype: esc(projtype), bank: esc(bank),
+    loan: esc(loan), sanction: esc(sanction), docPassKit: esc(docPassKit),
+    crmName: esc(crmName), crmMob: esc(crmMob), crmEmail: esc(crmEmail),
+    docLinkKit: esc(docLinkKit), docLinkUpload: esc(docLinkUpload),
+    kitHref: esc(safeUrl(docLinkKit)), uploadHref: esc(safeUrl(docLinkUpload)),
+    escName: esc(escName), escMob: esc(escMob), escEmail: esc(escEmail)
+  };
+
   const benefitRows = (benefits) => benefits.map((b,i) => `
     <tr>
       <td width="6%" style="padding:5px 10px;${i<benefits.length-1?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${i+1}.</span></td>
-      <td width="70%" style="padding:5px 10px;${i<benefits.length-1?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${b.name}</span></td>
-      <td width="24%" style="padding:5px 10px;${i<benefits.length-1?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${b.val}</span></td>
+      <td width="70%" style="padding:5px 10px;${i<benefits.length-1?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${esc(b.name)}</span></td>
+      <td width="24%" style="padding:5px 10px;${i<benefits.length-1?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${esc(b.val)}</span></td>
     </tr>`).join('');
 
   const schemeBlock = (name, benefits) => {
     if (!name) return '';
     return `
     <table cellpadding="0" cellspacing="0" width="100%" style="margin-bottom:1px;">
-      <tr><td style="background:#D8E8F8;padding:5px 10px;text-align:center;"><span style="color:#000000;font-size:12pt;font-weight:bold;font-family:'Times New Roman',serif;">${name}</span></td></tr>
+      <tr><td style="background:#D8E8F8;padding:5px 10px;text-align:center;"><span style="color:#000000;font-size:12pt;font-weight:bold;font-family:'Times New Roman',serif;">${esc(name)}</span></td></tr>
     </table>
     <table cellpadding="0" cellspacing="0" width="100%" style="background:#F5F7FA;margin-bottom:8px;">
       ${benefits.length ? benefitRows(benefits) : '<tr><td colspan="3" style="padding:8px 10px;font-size:12pt;color:#000000;font-family:\'Times New Roman\',serif;">[No benefits added]</td></tr>'}
@@ -1493,7 +1501,7 @@ function generateEmail() {
   const contactRow = (label, val, isLast) => val ? `
     <tr>
       <td width="32%" style="padding:6px 10px;${!isLast?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${label}</span></td>
-      <td style="padding:6px 10px;${!isLast?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${val}</span></td>
+      <td style="padding:6px 10px;${!isLast?'border-bottom:1px solid #dde3ea;':''}"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${esc(val)}</span></td>
     </tr>` : '';
 
   const contactRows = [
@@ -1511,7 +1519,7 @@ function generateEmail() {
     </td></tr>
     <tr><td style="background:#FDF0F0;border-left:3px solid #C0392B;padding:8px 14px;">
       ${notes.length
-        ? notes.map((n,i) => `<p style="margin:0 0 ${i<notes.length-1?'6':'0'}px;font-size:12pt;color:#000000;line-height:1.6;font-family:'Times New Roman',serif;">${i+1}. &nbsp; ${n}</p>`).join('')
+        ? notes.map((n,i) => `<p style="margin:0 0 ${i<notes.length-1?'6':'0'}px;font-size:12pt;color:#000000;line-height:1.6;font-family:'Times New Roman',serif;">${i+1}. &nbsp; ${esc(n)}</p>`).join('')
         : '<p style="margin:0;font-size:12pt;color:#555555;line-height:1.6;font-family:\'Times New Roman\',serif;">No important notes added.</p>'}
     </td></tr>
   </table>`;
@@ -1548,21 +1556,21 @@ function generateEmail() {
     <table cellpadding="0" cellspacing="0" width="100%" style="background:#F5F7FA;margin-top:1px;margin-bottom:14px;">
       <tr>
         <td width="17%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:11pt;color:#000000;font-family:'Times New Roman',serif;">Firm Name</span></td>
-        <td width="33%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${firm}</span></td>
+        <td width="33%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.firm}</span></td>
         <td width="17%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:11pt;color:#000000;font-family:'Times New Roman',serif;">Firm Type</span></td>
-        <td width="33%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${firmtype}</span></td>
+        <td width="33%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.firmtype}</span></td>
       </tr>
       <tr>
         <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:11pt;color:#000000;font-family:'Times New Roman',serif;">Project Type</span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${projtype}</span></td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.projtype}</span></td>
         <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:11pt;color:#000000;font-family:'Times New Roman',serif;">Bank (Branch)</span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${bank}</span></td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;white-space:nowrap;"><span style="font-size:11pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.bank}</span></td>
       </tr>
       <tr>
         <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:11pt;color:#000000;font-family:'Times New Roman',serif;">Loan Amount</span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">&#8377; ${loan}/-</span></td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">&#8377; ${E.loan}/-</span></td>
         <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Sanction Date</span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${sanction}</span></td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.sanction}</span></td>
       </tr>
     </table>
   </td></tr>
@@ -1577,15 +1585,15 @@ function generateEmail() {
     <table cellpadding="0" cellspacing="0" width="100%" style="background:#F5F7FA;margin-top:1px;margin-bottom:14px;">
       <tr>
         <td width="32%" style="padding:5px 10px;border-bottom:1px solid #dde3ea;border-right:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Name</span></td>
-        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${crmName}</span></td>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.crmName}</span></td>
       </tr>
       <tr>
         <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;border-right:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Mobile</span></td>
-        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${crmMob}</span></td>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.crmMob}</span></td>
       </tr>
       <tr>
         <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;border-right:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Email</span></td>
-        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${crmEmail}</span></td>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.crmEmail}</span></td>
       </tr>
       <tr>
         <td colspan="2" style="padding:5px 10px;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;"></span></td>
@@ -1615,15 +1623,15 @@ function generateEmail() {
     <table cellpadding="0" cellspacing="0" width="100%" style="background:#F5F7FA;margin-bottom:14px;">
       <tr>
         <td width="28%" style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Documents<br><span style="font-size:10pt;color:#888;">(Onboarding Kit)</span></span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><a href="${docLinkKit}" style="font-size:12pt;color:#1C3D5A;font-family:'Times New Roman',serif;word-break:break-all;">${docLinkKit}</a></td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;">${E.kitHref ? `<a href="${E.kitHref}" style="font-size:12pt;color:#1C3D5A;font-family:'Times New Roman',serif;word-break:break-all;">${E.docLinkKit}</a>` : `<span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${E.docLinkKit}</span>`}</td>
       </tr>
       <tr>
         <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Upload Link</span></td>
-        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;">${docLinkUpload ? `<a href="${docLinkUpload}" style="font-size:12pt;color:#1C3D5A;font-family:'Times New Roman',serif;word-break:break-all;">${docLinkUpload}</a>` : ''}</td>
+        <td style="padding:6px 10px;border-bottom:1px solid #dde3ea;">${E.uploadHref ? `<a href="${E.uploadHref}" style="font-size:12pt;color:#1C3D5A;font-family:'Times New Roman',serif;word-break:break-all;">${E.docLinkUpload}</a>` : (docLinkUpload ? `<span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">${E.docLinkUpload}</span>` : '')}</td>
       </tr>
       <tr>
         <td style="padding:6px 10px;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Password</span></td>
-        <td style="padding:6px 10px;"><span style="font-size:12pt;color:#000000;font-weight:bold;letter-spacing:1px;font-family:'Times New Roman',serif;">${docPassKit}</span></td>
+        <td style="padding:6px 10px;"><span style="font-size:12pt;color:#000000;font-weight:bold;letter-spacing:1px;font-family:'Times New Roman',serif;">${E.docPassKit}</span></td>
       </tr>
     </table>
   </td></tr>
@@ -1644,6 +1652,29 @@ function generateEmail() {
   </td></tr>
 
   <tr><td style="padding:10px 20px 16px;background:#ffffff;">${notesSection}</td></tr>
+${escName ? `
+  <tr><td style="padding:4px 20px 14px;background:#ffffff;">
+    <table cellpadding="0" cellspacing="0" width="100%"><tr>
+      <td style="background:#EAF1F6;padding:6px 10px;border-left:3px solid #1C3D5A;">
+        <span style="color:#1C3D5A;font-size:14pt;font-weight:bold;font-family:'Times New Roman',serif;">&#128226; Escalation Contact</span>
+      </td>
+    </tr></table>
+    <p style="margin:6px 0 6px;font-size:12pt;color:#000000;line-height:1.6;font-family:'Times New Roman',serif;">For any escalations, please feel free to reach out to:</p>
+    <table cellpadding="0" cellspacing="0" width="100%" style="background:#F5F7FA;margin-top:1px;">
+      <tr>
+        <td width="32%" style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Name</span></td>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.escName}</span></td>
+      </tr>
+      ${escMob ? `<tr>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Mobile</span></td>
+        <td style="padding:5px 10px;border-bottom:1px solid #dde3ea;"><span style="font-size:12pt;color:#000000;font-weight:bold;font-family:'Times New Roman',serif;">${E.escMob}</span></td>
+      </tr>` : ''}
+      ${escEmail ? `<tr>
+        <td style="padding:5px 10px;"><span style="font-size:12pt;color:#000000;font-family:'Times New Roman',serif;">Email</span></td>
+        <td style="padding:5px 10px;"><a href="mailto:${E.escEmail}" style="font-size:12pt;color:#1C3D5A;font-weight:bold;font-family:'Times New Roman',serif;">${E.escEmail}</a></td>
+      </tr>` : ''}
+    </table>
+  </td></tr>` : ''}
 
   <tr><td style="padding:18px 24px 4px;background:#ffffff;">
     <p style="margin:0 0 14px;font-size:12pt;color:#000000;line-height:1.8;font-family:'Times New Roman',serif;">Thank you once again for choosing us. Looking forward to a successful collaboration and to creating value for your business.</p>
@@ -1775,8 +1806,9 @@ function copyWhatsAppMessage() {
   if (addContact) msg += `Additional Contact = ${addContact}\n\n`;
   msg += `\n⚠ Important Notes \n\n`;
   msg += notesText ? `${notesText}\n\n` : '';
-  msg += `\nThe Government subsidy will be considered based on the lower of the appraisal report amount and the actual eligible expenditure.\n\n`;
-  msg += `The MANTRA Technical Textile Certificate is required at the time of application.\n\n\n`;
+  // C2: removed hard-coded "lower of appraisal" and "MANTRA Technical Textile Certificate" lines.
+  //     These now come only from the Notes checklist / custom notes.
+  msg += `\n`;
   if (escName) {
     msg += `For any escalations, please feel free to reach out to ${escName}, Mobile No. is ${escMob}, Email id. is [${escEmail}](mailto:${escEmail}).\n\n\n`;
   }

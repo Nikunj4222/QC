@@ -4,7 +4,7 @@ Quality check of the Customer Delight Department's onboarding email generator.
 
 | File | What it is |
 |---|---|
-| [`index.html`](index.html) | The Email Generator as reviewed ("1. Email Generator - Final") |
-| [`QC_REPORT.md`](QC_REPORT.md) | QC / QA findings: 6 critical, 9 major, 10 minor |
+| [`index.html`](index.html) | The Email Generator — v2 with all 6 critical QC fixes |
+| [`QC_REPORT.md`](QC_REPORT.md) | QC / QA findings and fix verification |
 
-**Status:** Not ready for production. See the report for the fix list.
+**Status (v2):** All 6 critical issues fixed and re-tested. 9 major and 10 minor issues still open — see the report.
